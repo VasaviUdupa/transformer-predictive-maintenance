@@ -1,0 +1,64 @@
+# Data files (too large for git)
+data/*.npz
+data/*.csv
+!data/scaler_params.npz
+
+# Model checkpoints
+results/*.pth
+results/*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter
+.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Figures (can be regenerated)
+figures/**/*.png
+figures/**/*.pdf
+!figures/README.md
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Reports and presentations (separate repo/submission)
+report/
+presentation/
+proposal/
+knowledge/

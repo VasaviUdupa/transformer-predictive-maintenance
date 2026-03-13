@@ -1,0 +1,4 @@
+architecture,rul_rmse_uncensored,rul_params,rul_train_sec,fdd_macro_f1,fdd_params,fdd_train_sec
+LSTM,94.43,215169,49.3,0.8517,201220,45.4
+GRU,88.34,161409,37.9,0.8834,151044,33.6
+1D-CNN,116.22,160257,32.7,0.7891,135556,27.2
